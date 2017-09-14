@@ -1,3 +1,4 @@
+
 ```
 /etc/nginx/nginx.conf
 http {
